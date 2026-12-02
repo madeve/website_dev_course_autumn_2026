@@ -2,16 +2,22 @@
 
 body {
     min-height: 100vh;
+    display:flex;
+    flex-direction: column;
     background: radial-gradient(circle at center, #6352ff 20%, #a04c90 80%);
     color: #ff7474;
-}
     
+}
+
+main {
+    flex: 1;
+}
 /* NAVBAR styles */
 .navbar {
-    background-color: #851e73;
+    background-color: #a04c90;
     font-family: 'Arial', sans-serif;
     font-size: 18px;
-    border-bottom: 2px solid #000000;
+    border-bottom: 5px solid #000000;
 }
 
 /* HEADING styles */
@@ -24,6 +30,7 @@ h1 {
     font-weight: bold;
 }
 
+/*TEXT styles */
 
 .row {
     color: #000000;
@@ -31,11 +38,28 @@ h1 {
     font-weight: 500;
 }
 
+/* CARD styles */
 .card {
     background-color: #6b42ff;
-    border: 1.5px solid #000000;
-    
+    border: 1px solid #000000;
 }
 
+.btn-primary {
+    background-color: #1a5fc7;
+    color: #000000;
+    font-weight: 500;
+    border-color: #000000;
+    border-radius: 10px;
 
-   
+}
+
+/* FOOTER styles */
+.footer-container {
+    background-color: #a04c90;
+    text-align: center;
+    padding: 50px 0;
+    border-top: 5px solid #000000;
+}
+.footer-container a {
+     color: #000000;
+}
