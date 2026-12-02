@@ -1,0 +1,41 @@
+
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at center, #6352ff 20%, #a04c90 80%);
+    color: #ff7474;
+}
+    
+/* NAVBAR styles */
+.navbar {
+    background-color: #851e73;
+    font-family: 'Arial', sans-serif;
+    font-size: 18px;
+    border-bottom: 2px solid #000000;
+}
+
+/* HEADING styles */
+h1 {
+    font-family: 'Arial', sans-serif;
+    font-size: 36px;
+    color: #000000;
+    text-align: center;
+    margin-top: 50px;
+    font-weight: bold;
+}
+
+
+.row {
+    color: #000000;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.card {
+    background-color: #6b42ff;
+    border: 1.5px solid #000000;
+    
+}
+
+
+   
