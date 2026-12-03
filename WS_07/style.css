@@ -7,7 +7,7 @@ body {
     min-height: 100vh;
     display:flex;
     flex-direction: column;
-    background: radial-gradient(circle at center, #6352ff 20%, #a04c90 80%);
+    background: radial-gradient(circle at center, #993db3 20%, #ab30ca 80%);
     color: #ff7474;
     overflow-x: hidden;
     
@@ -18,7 +18,7 @@ main {
 }
 /* NAVBAR styles */
 .navbar {
-    background-color: #a04c90;
+    background: radial-gradient(ellipse at center, #a52b9b 20%, #601b69 80%);
     font-family: 'Arial', sans-serif;
     font-size: 18px;
     border-bottom: 5px solid #000000;
@@ -35,7 +35,14 @@ main {
     scale: 1.0;
 }
 
+.navbar .navbar-toggler {
+    background-color: #bf34e9;
+    border: 2.5px solid #000000;
+    border-radius: 10px;
+}
+
 .navbar .navbar-toggler:hover {
+    background-color: #c753e7;
     scale: 1.1;
 }
 
@@ -59,16 +66,17 @@ h1 {
 
 /* CARD styles */
 .card {
-    background-color: #6b42ff;
-    border: 1px solid #000000;
+    background-color: #d487e9;
+    border: 2px solid #000000;
 }
 
 .btn-primary {
-    background-color: #1a5fc7;
+    background-color: #bf34e9 ;
     color: #000000;
     font-weight: 500;
     border-color: #000000;
     border-radius: 10px;
+    border: 2px solid #000000;
 }
 
 .btn-primary:hover {
@@ -79,9 +87,75 @@ h1 {
     scale: 1.1;
 }
 
+
+/* ACCORDION styles */
+.accordion {
+    background-color: #c753e7;
+}
+
+
+.accordion-body {
+    background-color: #d487e9;
+    color: #000000;
+    font-weight: 400;
+}
+
+.accordion-item {
+    background-color: #d487e9;
+    border: 2px solid #000000;
+}
+
+.accordion-button {
+    background-color: #884b9b;
+    color: #000000;
+    font-weight: 500;
+    transition: background-color 2s ease, color 2s ease;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #884b9b;
+    color: #000000;
+    font-weight: 700;
+}
+
+.accordion-button:hover {
+    background-color: #cc6ce7;
+    color: #000000;
+    font-weight: 700;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* FOOTER styles */
 .footer-container {
-    background-color: #a04c90;
+    background-color: #a52b9b;
+    background: radial-gradient(ellipse at center, #a52b9b 20%, #601b69 80%);
+    opacity: 0.8;
     text-align: center;
     padding: 50px 0;
     border-top: 5px solid #000000;
