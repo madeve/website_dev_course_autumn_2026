@@ -159,7 +159,7 @@ h1 {
 }
 
 .accordion-button:focus {
-   box-shadow: 0 0 0 0.2rem #884b9b;
+    box-shadow: 0 0 0 0.2rem #000000;
     outline: none;
 }
 
@@ -216,7 +216,7 @@ h1 {
 .form-select:focus {
     background-color: #d487e9;
     border-color: #000000;
-    box-shadow: 0 0 0 0.2rem #884b9b;
+    box-shadow: 0 0 0 0.1rem #000000;
     outline: none;
 }
 
@@ -246,6 +246,18 @@ background-color: #962895;
 
 /* NOTE styles */
 .note {
+    background-color: #884b9b;
+    color: #000000;
+    font-weight: 500;
+    border-color: #000000;
+    border-radius: 10px;
+    border: 2px solid #000000;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* IF-NOTE styles */
+.if-note {
     background-color: #d487e9;
     color: #000000;
     font-weight: 500;
