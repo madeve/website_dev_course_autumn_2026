@@ -16,6 +16,7 @@ body {
 main {
     flex: 1;
 }
+
 /* NAVBAR styles */
 .navbar {
     background: radial-gradient(ellipse at center, #a52b9b 20%, #601b69 80%);
@@ -24,6 +25,7 @@ main {
     border-bottom: 5px solid #000000;
 }
 
+/* NAVLINK styles, bigger font when hovered */
 .navbar-nav .nav-link {
     color: #000000;
     font-weight: 500;
@@ -32,18 +34,18 @@ main {
 .navbar-nav .nav-link:hover {
     color: #000000;
     font-weight: 700;
-    scale: 1.0;
 }
 
+/* HAMBURGER MENU, color change + bigger scale when hovered */
 .navbar .navbar-toggler {
-    background-color: #884b9b;
+    background-color: #d487e9;
     border: 2.5px solid #000000;
     border-radius: 10px;
     transition: background-color 0.5s ease, color 0.5s ease;
 }
 
 .navbar .navbar-toggler:hover {
-    background-color: #d487e9;
+    background-color: #962895;
     scale: 1.1;
 }
 
@@ -57,17 +59,15 @@ h1 {
     font-weight: bold;
 }
 
-
-/*HR styles */
+/* HR styles */
 .hr {
-    border: 2px solid #000000;
+    border: 2px dotted #520650;
     width: 100%;
     margin: 20px auto;
     opacity: 0.8;
 }
 
-/*TEXT styles */
-
+/* ROW TEXT style */
 .row {
     color: #000000;
     font-size: 20px;
@@ -86,6 +86,7 @@ h1 {
     padding-bottom: 4rem;
 }
 
+/* CARD BUTTON styles, color change when hovered */
 .card .btn-primary {
     position: absolute;
     bottom: 1rem;
@@ -94,7 +95,7 @@ h1 {
 }
 
 .btn-primary {
-    background-color: #962895 ;
+    background-color: #d487e9; ;
     color: #000000;
     font-weight: 500;
     border-color: #000000;
@@ -103,27 +104,28 @@ h1 {
 }
 
 .btn-primary:hover {
-    background-color: #d487e9;
+    background-color: #962895;
     color: #000000;
     font-weight: 700;
     border-color: #000000;
     scale: 1.1;
 }
 
-
-/*QUOTE styles */
+/* QUOTE styles */
 .blockquote {
     font-family: 'Brush Script MT', cursive, sans-serif;
     font-size: 34px;
 }
 
-
+/* ARTISTS & SONGS text styles */
+.artson {
+    font-size: 25px;
+}
 
 /* ACCORDION styles */
 .accordion {
     background-color: #c753e7;
 }
-
 
 .accordion-body {
     background-color: #d487e9;
@@ -136,11 +138,11 @@ h1 {
     border: 2px solid #000000;
 }
 
+/* ACCORDION BUTTON styles, color change when hovered & active border color */
 .accordion-button {
     background-color: #884b9b;
     color: #000000;
     font-weight: 500;
-
     transition: background-color 2s ease, color 2s ease;
 }
 
@@ -156,7 +158,15 @@ h1 {
     font-weight: 700;
 }
 
+.accordion-button:focus {
+   box-shadow: 0 0 0 0.2rem #884b9b;
+    outline: none;
+}
 
+.card .btn-primary:active {
+    background-color: #d487e9;
+    border-color: #000;
+}
 
 /* CAROUSEL styles */
 .carousel {
@@ -167,25 +177,127 @@ h1 {
 }
 
 .carousel-caption {
-    
-    color: #ffffff;
-    padding: 10px;
-    bottom: 1rem;
+    color: #fffbfb;
     font-weight: 500;
+    left: 0;
+    right: 0;
+    width: auto;
 }
 
+/* CAROUSEL BUTTON styles */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #d487e9;
+    border-radius: 50%;
+    padding: 10px;
+    border: 2px solid #000000;
+}
 
+/* FORM styles */
+.form-control {
+    background-color: #d487e9;
+    color: #000000;
+    font-weight: 500;
+    border-color: #000000;
+    border-radius: 10px;
+    border: 2px solid #000000;
+}
 
+.form-select {
+    background-color: #d487e9;
+    color: #000000;
+    font-weight: 500;
+    border-color: #000000;
+    border-radius: 10px;
+    border: 2px solid #000000;
+}
 
+.form-control:focus,
+.form-select:focus {
+    background-color: #d487e9;
+    border-color: #000000;
+    box-shadow: 0 0 0 0.2rem #884b9b;
+    outline: none;
+}
 
+/* SEND BUTTON styles */
+.btn-outline-success {
+       background-color: #d487e9 ;
+    color: #000000;
+    font-weight: 500;
+    border-color: #000000;
+    border-radius: 10px;
+    border: 2px solid #000000;
+}
 
+/* SEND BUTTON change color when hovered & when held down */
+.btn-outline-success:hover {
+background-color: #962895;
+    color: #000000;
+    font-weight: 700;
+    border-color: #000000;
+    scale: 1.1;
+}
 
+.mb-3 .btn-outline-success:active {
+    background-color: #d487e9;
+    border-color: #000;
+}
 
+/* NOTE styles */
+.note {
+    background-color: #d487e9;
+    color: #000000;
+    font-weight: 500;
+    border-color: #000000;
+    border-radius: 10px;
+    border: 2px solid #000000;
+    padding: 20px;
+    margin-top: 20px;
+}
 
+/* ATTENTION NOTE, automatic color change */
+.attention-note {
+    background-color: #d487e9;
+    color: #000000;
+    font-weight: 500;
+    border-color: #000000;
+    border-radius: 10px;
+    border: 2px solid #000000;
+    padding: 20px;
+    margin-top: 20px;
+    animation: colorChange 8s infinite alternate;
+}
 
+@keyframes colorChange {
+    33% {background-color: #962895;}
+    66% {background-color: #d487e9;}
+    100% {background-color: #884b9b;}
+}
 
+/* ROTATE NOTE showing only on xs and sm devices*/
+.rotate {
+display: block;
+}
 
+@media (orientation: landscape), (min-width: 768px) {
+    .rotate {
+        display: none;
+    }
+}
 
+/* GRID for Artists & Songs page pictures */
+ .grid-container {
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 10px; 
+}
+
+.grid-item {
+    border: 4px solid #000000;
+    border-radius: 10px;
+}
 
 /* FOOTER styles */
 .footer-container {
