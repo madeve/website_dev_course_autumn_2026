@@ -10,7 +10,6 @@ body {
     background: radial-gradient(circle at center, #993db3 20%, #ab30ca 80%);
     color: #ff7474;
     overflow-x: hidden;
-    
 }
 
 main {
@@ -36,22 +35,22 @@ main {
     font-weight: 700;
 }
 
-/* HAMBURGER MENU, color change + bigger scale when hovered */
+/* HAMBURGER MENU, color change +bigger scale when hovered */
 .navbar .navbar-toggler {
-    background-color: #d487e9;
+    background-color: #962895;
     border: 2.5px solid #000000;
     border-radius: 10px;
     transition: background-color 0.5s ease, color 0.5s ease;
 }
 
 .navbar .navbar-toggler:hover {
-    background-color: #962895;
+    background-color: #641e63;
     scale: 1.1;
 }
 
 /* HEADING styles */
 h1 {
-    font-family: 'Arial', sans-serif;
+    font-family: 'Times New Roman', arial, sans-serif;
     font-size: 36px;
     color: #000000;
     text-align: center;
@@ -123,10 +122,6 @@ h1 {
 }
 
 /* ACCORDION styles */
-.accordion {
-    background-color: #c753e7;
-}
-
 .accordion-body {
     background-color: #d487e9;
     color: #000000;
@@ -182,6 +177,7 @@ h1 {
     left: 0;
     right: 0;
     width: auto;
+    padding: 5px;
 }
 
 /* CAROUSEL BUTTON styles */
@@ -330,3 +326,4 @@ display: block;
     font-weight: 700;
     scale: 1.1;
 }
+
