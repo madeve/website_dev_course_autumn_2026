@@ -60,7 +60,7 @@ h1 {
 
 /* HR styles */
 .hr {
-    border: 2px dotted #520650;
+    border: 2px dotted #000000;
     width: 100%;
     margin: 20px auto;
     opacity: 0.8;
